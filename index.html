@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="ui-overlay" id="start-screen">
+            <h1 class="game-title">NEON SNAKE</h1>
+            <p class="instruction">使用方向鍵或 WASD 移動</p>
+            <button id="start-btn" class="glow-btn">開始遊戲</button>
+        </div>
+
+        <div class="ui-overlay hidden" id="game-over-screen">
+            <h2 class="game-over-title">GAME OVER</h2>
+            <p class="final-score">得分: <span id="final-score-value">0</span></p>
+            <button id="restart-btn" class="glow-btn">再次挑戰</button>
+        </div>
+
+        <div class="hud">
+            <div class="score-container">
+                <span class="label">SCORE</span>
+                <span id="score">0</span>
+            </div>
+            <div class="high-score-container">
+                <span class="label">BEST</span>
+                <span id="high-score">0</span>
+            </div>
+        </div>
+
+        <canvas id="game-canvas" width="600" height="600"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
